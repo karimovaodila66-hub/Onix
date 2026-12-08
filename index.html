@@ -1,0 +1,705 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chevrolet Onix — Yangi haydash hissi. Rasmiy uslubdagi premium avtomobil ko'rgazma sayti: modellar, narxlar, texnik xususiyatlar, galereya va Test Drive." />
+  <title>CHEVROLET ONIX — Yangi haydash hissi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-bowtie">
+        <svg viewBox="0 0 120 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M37 4H83L77 14H116L107 30H77L71 40H25L31 30H4L13 14H43L37 4Z" stroke="url(#goldGrad)" stroke-width="2.5" fill="url(#goldFill)"/>
+          <defs>
+            <linearGradient id="goldGrad" x1="4" y1="4" x2="116" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#F6D365"/>
+              <stop offset="0.5" stop-color="#D4AF37"/>
+              <stop offset="1" stop-color="#FFF2B2"/>
+            </linearGradient>
+            <linearGradient id="goldFill" x1="4" y1="4" x2="116" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#B8860B" stop-opacity="0.25"/>
+              <stop offset="1" stop-color="#F6D365" stop-opacity="0.45"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="preloader-text">ONIX</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Chevrolet Onix Bosh sahifa">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 120 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M37 4H83L77 14H116L107 30H77L71 40H25L31 30H4L13 14H43L37 4Z" fill="url(#navGold)" stroke="#F6E299" stroke-width="1.8"/>
+            <path d="M40 9H78L73.5 17H108L102 27H73.5L68.5 35H30L35 27H11.5L17.5 17H45L40 9Z" fill="#0B0C10"/>
+            <defs>
+              <linearGradient id="navGold" x1="4" y1="4" x2="116" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#E7C25D"/>
+                <stop offset="0.5" stop-color="#F9E395"/>
+                <stop offset="1" stop-color="#B5892E"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-divider"></span>
+        <span class="brand-wordmark">ONIX</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Asosiy navigatsiya">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Bosh sahifa</a></li>
+          <li><a href="#models" class="nav-link">Modellar</a></li>
+          <li><a href="#specs" class="nav-link">Texnik xususiyatlar</a></li>
+          <li><a href="#gallery" class="nav-link">Galereya</a></li>
+          <li><a href="#about" class="nav-link">Biz haqimizda</a></li>
+          <li><a href="#contact" class="nav-link">Aloqa</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-glass btn-sm" id="openRegModalNav">
+            Ro‘yxatdan o‘tish
+          </button>
+          <a href="#test-drive" class="btn btn-primary btn-sm">
+            Test Drive
+          </a>
+        </div>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <img src="images/hero-main.jpg" alt="Chevrolet Onix Flagman Sedani" class="hero-img" />
+        <div class="hero-overlay"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top">
+          <div class="hero-badge reveal">
+            <span class="pulse-dot"></span>
+            <span>YANGI AVLOD CHEVROLET SEDAN</span>
+          </div>
+          <h1 class="hero-title" aria-label="Chevrolet Onix">
+            <span class="hero-subbrand">CHEVROLET</span>
+            <span class="hero-main-name">ONIX</span>
+          </h1>
+          <p class="hero-slogan">“Yangi haydash hissi”</p>
+          <p class="hero-desc">
+            Aerodinamik siluet, kuchli 1.2L Turbo dinamikasi va intellektual xavfsizlik tizimlari bir nuqtada jamlangan zamonaviy shahar sedani.
+          </p>
+          <div class="hero-cta">
+            <a href="#models" class="btn btn-primary btn-lg">
+              <span>Modellarni ko‘rish</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#test-drive" class="btn btn-glass btn-lg">
+              <span>Test Drive</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-metrics glass-panel">
+          <div class="metric-item">
+            <span class="metric-value">132 <small>o.k.</small></span>
+            <span class="metric-label">1.2L Turbo quvvati</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <span class="metric-value">5.9 <small>L/100km</small></span>
+            <span class="metric-label">Tejamkor sarf</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <span class="metric-value">469 <small>L</small></span>
+            <span class="metric-label">Keng yukxona</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <span class="metric-value">6 <small>ta</small></span>
+            <span class="metric-label">Xavfsizlik yostiqchasi</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#carousel-section" class="scroll-indicator" aria-label="Pastga tushish">
+        <span>Pastga</span>
+        <div class="scroll-mouse"><span></span></div>
+      </a>
+    </section>
+
+    <!-- Carousel Section -->
+    <section id="carousel-section" class="section carousel-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">360° VIZUAL TAASSUROT</span>
+          <h2 class="section-title">Chevrolet Onix <span class="text-accent">har bir rakursda</span></h2>
+          <p class="section-subtitle">
+            Zamonaviy chiziqlar, LED yoritish texnologiyasi va ergonomik salon — 10 ta eksklyuziv surat orqali tanishing.
+          </p>
+        </div>
+
+        <div class="carousel-wrapper glass-panel reveal" id="onixCarousel" tabindex="0" aria-roledescription="carousel" aria-label="Chevrolet Onix fotogalereya karuseli">
+          <div class="carousel-viewport" id="carouselViewport">
+            <div class="carousel-track" id="carouselTrack">
+              <!-- Slides rendered dynamically by script.js -->
+            </div>
+          </div>
+
+          <button type="button" class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Oldingi rasm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="carousel-btn carousel-next" id="carouselNext" aria-label="Keyingi rasm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+
+          <div class="carousel-controls-bar">
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slaydlar indikatori"></div>
+            <div class="carousel-meta">
+              <span class="carousel-counter" id="carouselCounter">01 / 10</span>
+              <button type="button" class="carousel-toggle-btn" id="carouselToggleBtn" aria-pressed="false">
+                <span class="toggle-icon" id="carouselToggleIcon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                </span>
+                <span id="carouselToggleText">To‘xtatish</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-progress">
+            <div class="carousel-progress-bar" id="carouselProgressBar"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="section models-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">KOMPLEKTATSIYALAR VA NARXLAR</span>
+          <h2 class="section-title">O‘zingizga mos <span class="text-accent">Onix modelini</span> tanlang</h2>
+          <p class="section-subtitle">
+            Barcha modellar zamonaviy xavfsizlik va qulaylik tizimlari bilan jihozlangan.
+          </p>
+        </div>
+
+        <!-- Filter & Color Strip -->
+        <div class="models-toolbar reveal">
+          <div class="filter-tabs" role="group" aria-label="Modellarni saralash">
+            <button type="button" class="filter-btn active" data-filter="all">Barcha modellar</button>
+            <button type="button" class="filter-btn" data-filter="MT">Mexanik (MT)</button>
+            <button type="button" class="filter-btn" data-filter="AT">Avtomat (AT)</button>
+            <button type="button" class="filter-btn" data-filter="Turbo">Turbo</button>
+          </div>
+          <div class="demo-price-note">
+            <span class="info-dot">i</span>
+            <span>Ko‘rsatilgan narxlar demo maqsadida keltirilgan (O‘zbekiston so‘mida)</span>
+          </div>
+        </div>
+
+        <div class="models-grid" id="modelsGrid">
+          <!-- Model cards rendered dynamically from JS database -->
+        </div>
+
+        <!-- Interactive Color Preview Bar -->
+        <div class="color-showcase glass-panel reveal">
+          <div class="color-showcase-info">
+            <span class="section-tag">KUZOV RANGLARI</span>
+            <h3>Kuzov rangini jonli ko‘ring</h3>
+            <p id="selectedColorDesc">Summit White — sof va klassik marvarid oq rang.</p>
+            <div class="color-swatches" id="colorSwatches" role="group" aria-label="Kuzov rangi tanlovi">
+              <!-- Swatches populated by JS -->
+            </div>
+          </div>
+          <div class="color-showcase-stage">
+            <div class="stage-spotlight"></div>
+            <img src="images/color-6.png" alt="Chevrolet Onix rang namunasi" id="colorPreviewImg" />
+            <span class="color-name-badge" id="colorNameBadge">Summit White</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Specifications Section -->
+    <section id="specs" class="section specs-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">MUHANDISLIK MUKAMMALLIGI</span>
+          <h2 class="section-title">Texnik <span class="text-accent">xususiyatlar</span></h2>
+          <p class="section-subtitle">
+            GM GEM global platformasi asosida yaratilgan yuqori samaradorlik va ishonchlilik ko‘rsatkichlari.
+          </p>
+        </div>
+
+        <div class="specs-grid" id="specsGrid">
+          <!-- Spec cards rendered cleanly -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">10 TA ORIGINAL RAKURS</span>
+          <h2 class="section-title">Avtomobil <span class="text-accent">galereyasi</span></h2>
+          <p class="section-subtitle">
+            Tashqi ko‘rinishdan tortib interyer va detallargacha — surat ustiga bosib katta oynada tomosha qiling.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Galereya bo‘limlari">
+          <button type="button" class="filter-btn active" data-gallery-filter="all">Barchasi (10)</button>
+          <button type="button" class="filter-btn" data-gallery-filter="exterior">Tashqi ko‘rinish</button>
+          <button type="button" class="filter-btn" data-gallery-filter="interior">Salon va Dashboard</button>
+          <button type="button" class="filter-btn" data-gallery-filter="details">Detallar va Ranglar</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Gallery items rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-img-card glass-panel">
+              <img src="images/ext-10.jpg" alt="Chevrolet Onix shahar muhitida" />
+              <div class="about-float-badge glass-panel">
+                <strong>3 Yil / 100 000 km</strong>
+                <span>Rasmiy zavod kafolati</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <span class="section-tag">BIZ HAQIMIZDA</span>
+            <h2 class="section-title">Zamonaviy texnologiya va <span class="text-accent">ishonch uyg‘unligi</span></h2>
+            <p class="about-text">
+              Chevrolet Onix — General Motors’ning global GEM (Global Emerging Markets) arxitekturasida ishlab chiqilgan yangi avlod sedani. Mustahkam yuqori kuchlanishli po‘lat kuzov, turbo dvigatel tejamkorligi va intellektual yordamchi tizimlar har bir safarni xavfsiz va zavqli qiladi.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-box glass-panel">
+                <div class="highlight-num">90+</div>
+                <div class="highlight-label">Yuqori mustahkamlikdagi po‘lat qismlar</div>
+              </div>
+              <div class="highlight-box glass-panel">
+                <div class="highlight-num">8"</div>
+                <div class="highlight-label">Chevrolet MyLink sensorli ekran</div>
+              </div>
+              <div class="highlight-box glass-panel">
+                <div class="highlight-num">5★</div>
+                <div class="highlight-label">Latin NCAP xavfsizlik reytingi</div>
+              </div>
+            </div>
+            <div class="about-actions">
+              <button type="button" class="btn btn-primary" id="openRegFromAbout">Maslahat va ariza</button>
+              <a href="#test-drive" class="btn btn-glass">Test Drive bron qilish</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Test Drive Section -->
+    <section id="test-drive" class="section testdrive-section">
+      <div class="container">
+        <div class="testdrive-card glass-panel reveal">
+          <div class="testdrive-info">
+            <span class="section-tag">SHAXSIY TAJRIBA</span>
+            <h2 class="section-title">Chevrolet Onix’ni <span class="text-accent">o‘zingiz boshqaring</span></h2>
+            <p class="section-subtitle">
+              Turbo quvvat, silliq 6 pog‘onali avtomat uzatma va zamonaviy boshqaruv qulayligini real yo‘lda his qiling. Qulay sana va hududni tanlang.
+            </p>
+
+            <div class="testdrive-perks">
+              <div class="perk-item">
+                <span class="perk-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                </span>
+                <span>Tajribali mutaxassis hamrohligida bepul sinov</span>
+              </div>
+              <div class="perk-item">
+                <span class="perk-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                </span>
+                <span>Barcha komplektatsiyalarni solishtirish imkoniyati</span>
+              </div>
+              <div class="perk-item">
+                <span class="perk-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                </span>
+                <span>Sizga qulay kun va shaharda tashkil etiladi</span>
+              </div>
+            </div>
+
+            <div class="testdrive-preview-img">
+              <img src="images/onix-dashboard.jpg" alt="Chevrolet Onix haydovchi kokpiti" />
+            </div>
+          </div>
+
+          <form id="testDriveForm" class="testdrive-form" novalidate>
+            <h3>Test Drive’ga yozilish</h3>
+            <div class="form-group">
+              <label for="tdName">Ismingiz *</label>
+              <input type="text" id="tdName" name="tdName" placeholder="Masalan: Sardor" required />
+              <span class="error-msg" data-error-for="tdName"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="tdPhone">Telefon raqamingiz *</label>
+              <input type="tel" id="tdPhone" name="tdPhone" placeholder="+998 90 123 45 67" required />
+              <span class="error-msg" data-error-for="tdPhone"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="tdModel">Modelni tanlang *</label>
+              <select id="tdModel" name="tdModel" required>
+                <option value="">Modelni tanlang...</option>
+                <!-- Populated by JS -->
+              </select>
+              <span class="error-msg" data-error-for="tdModel"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tdDate">Qulay sana *</label>
+                <input type="date" id="tdDate" name="tdDate" required />
+                <span class="error-msg" data-error-for="tdDate"></span>
+              </div>
+              <div class="form-group">
+                <label for="tdRegion">Hudud *</label>
+                <select id="tdRegion" name="tdRegion" required>
+                  <option value="">Hududni tanlang...</option>
+                  <option value="Toshkent shahri">Toshkent shahri</option>
+                  <option value="Toshkent viloyati">Toshkent viloyati</option>
+                  <option value="Samarqand">Samarqand</option>
+                  <option value="Buxoro">Buxoro</option>
+                  <option value="Farg‘ona">Farg‘ona</option>
+                  <option value="Andijon">Andijon</option>
+                  <option value="Namangan">Namangan</option>
+                  <option value="Qashqadaryo">Qashqadaryo</option>
+                  <option value="Xorazm">Xorazm</option>
+                  <option value="Navoiy">Navoiy</option>
+                </select>
+                <span class="error-msg" data-error-for="tdRegion"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <span>Test Drive’ga yozilish</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+
+            <div class="form-success" id="testDriveSuccess" role="status" aria-live="polite" hidden>
+              <div class="success-icon">✓</div>
+              <div>
+                <strong>Arizangiz muvaffaqiyatli qabul qilindi!</strong>
+                <p id="testDriveSuccessText"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">DOIM ALOQADAMIZ</span>
+          <h2 class="section-title">Aloqa va <span class="text-accent">rasmiy dilerlik</span></h2>
+          <p class="section-subtitle">
+            Savollaringiz bormi? Mutaxassislarimiz sizga har kuni yordam berishga tayyor.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card glass-panel reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3>Call-markaz</h3>
+            <p>Har kuni 09:00 dan 20:00 gacha</p>
+            <a href="tel:+998781417777" class="contact-link">+998 78 141 77 77</a>
+          </div>
+
+          <div class="contact-card glass-panel reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Bosh avtosalon</h3>
+            <p>Toshkent sh., Amir Temur shoh ko‘chasi, 107B</p>
+            <span class="contact-link muted-link">Dushanba – Yakshanba</span>
+          </div>
+
+          <div class="contact-card glass-panel reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <h3>Elektron pochta</h3>
+            <p>Taklif va hamkorlik uchun</p>
+            <a href="mailto:info@chevrolet-onix.uz" class="contact-link">info@chevrolet-onix.uz</a>
+          </div>
+
+          <div class="contact-card glass-panel contact-cta-card reveal">
+            <h3>Shaxsiy taklif olish</h3>
+            <p>Sizni qiziqtirgan Chevrolet Onix modeli uchun onlayn ariza qoldiring.</p>
+            <button type="button" class="btn btn-primary btn-block" id="openRegModalContact">
+              Ro‘yxatdan o‘tish
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand">
+            <span class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 120 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M37 4H83L77 14H116L107 30H77L71 40H25L31 30H4L13 14H43L37 4Z" fill="url(#footGold)" stroke="#F6E299" stroke-width="1.8"/>
+                <path d="M40 9H78L73.5 17H108L102 27H73.5L68.5 35H30L35 27H11.5L17.5 17H45L40 9Z" fill="#070709"/>
+                <defs>
+                  <linearGradient id="footGold" x1="4" y1="4" x2="116" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#E7C25D"/>
+                    <stop offset="0.5" stop-color="#F9E395"/>
+                    <stop offset="1" stop-color="#B5892E"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-divider"></span>
+            <span class="brand-wordmark">ONIX</span>
+          </a>
+          <p class="footer-desc">
+            Chevrolet Onix — zamonaviy dizayn, tejamkor Turbo dvigatel va ilg‘or xavfsizlik texnologiyalarini birlashtirgan premium shahar sedani.
+          </p>
+          <div class="social-links" aria-label="Ijtimoiy tarmoqlar">
+            <a href="https://www.instagram.com/chevroletuz/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://t.me/uzautomotors_official" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21.5 3.5L2.5 11l6.5 2.3L18.5 6.5l-7 8.2v5.8l3.8-3.8 4.4 3.3 1.8-16.5z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@UzAutoMotorsOfficial" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 16 12 10 15" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigatsiya</h4>
+          <ul>
+            <li><a href="#hero">Bosh sahifa</a></li>
+            <li><a href="#carousel-section">360° Ko‘rinish</a></li>
+            <li><a href="#models">Modellar</a></li>
+            <li><a href="#specs">Texnik xususiyatlar</a></li>
+            <li><a href="#gallery">Galereya</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#test-drive">Test Drive</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Modellar</h4>
+          <ul id="footerModelsList">
+            <li><a href="#models" data-select-model="Onix LS MT">Onix LS MT</a></li>
+            <li><a href="#models" data-select-model="Onix 3LT MT">Onix 3LT MT</a></li>
+            <li><a href="#models" data-select-model="Onix LTZ Turbo AT">Onix LTZ Turbo AT</a></li>
+            <li><a href="#models" data-select-model="Onix Premier 2 Plus">Onix Premier 2 Plus</a></li>
+            <li><a href="#models" data-select-model="Onix Redline">Onix Redline</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aloqa</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span>Telefon:</span>
+              <a href="tel:+998781417777">+998 78 141 77 77</a>
+            </li>
+            <li>
+              <span>Manzil:</span>
+              <span>Toshkent sh., Amir Temur shoh ko‘chasi, 107B</span>
+            </li>
+            <li>
+              <span>Email:</span>
+              <a href="mailto:info@chevrolet-onix.uz">info@chevrolet-onix.uz</a>
+            </li>
+            <li>
+              <span>Ish vaqti:</span>
+              <span>Har kuni 09:00 – 20:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 CHEVROLET ONIX. Barcha huquqlar himoyalangan. Rasmiy uslubdagi ko‘rgazma portali (demo narxlar).</p>
+        <div class="footer-bottom-links">
+          <a href="#specs">Texnik reglament</a>
+          <a href="#about">Kafolat shartlari</a>
+          <a href="#contact">Dilerlik markazlari</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Yuqoriga qaytish">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Registration / Buy Modal -->
+  <div class="modal-backdrop" id="regModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="regModalTitle">
+    <div class="modal-dialog glass-panel">
+      <button type="button" class="modal-close" id="closeRegModal" aria-label="Oynani yopish">×</button>
+      <div class="modal-header">
+        <span class="section-tag">ARIZA QOLDIRISH</span>
+        <h2 id="regModalTitle">Ro‘yxatdan o‘tish va <span class="text-accent">sotib olish</span></h2>
+        <p>Ma'lumotlaringizni qoldiring — dilerlik menejeri siz bilan bog‘lanib batafsil ma'lumot beradi.</p>
+      </div>
+
+      <form id="registrationForm" class="modal-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regFirstName">Ism *</label>
+            <input type="text" id="regFirstName" name="firstName" placeholder="Ismingiz" required />
+            <span class="error-msg" data-error-for="regFirstName"></span>
+          </div>
+          <div class="form-group">
+            <label for="regLastName">Familiya *</label>
+            <input type="text" id="regLastName" name="lastName" placeholder="Familiyangiz" required />
+            <span class="error-msg" data-error-for="regLastName"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regPhone">Telefon raqam *</label>
+            <input type="tel" id="regPhone" name="phone" placeholder="+998 90 123 45 67" required />
+            <span class="error-msg" data-error-for="regPhone"></span>
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Elektron pochta *</label>
+            <input type="email" id="regEmail" name="email" placeholder="example@mail.uz" required />
+            <span class="error-msg" data-error-for="regEmail"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regModel">Qiziqilgan Onix modeli *</label>
+            <select id="regModel" name="model" required>
+              <option value="">Modelni tanlang...</option>
+              <!-- Populated by JS -->
+            </select>
+            <span class="error-msg" data-error-for="regModel"></span>
+          </div>
+          <div class="form-group">
+            <label for="regRegion">Viloyat yoki shahar *</label>
+            <select id="regRegion" name="region" required>
+              <option value="">Tanlang...</option>
+              <option value="Toshkent shahri">Toshkent shahri</option>
+              <option value="Toshkent viloyati">Toshkent viloyati</option>
+              <option value="Samarqand">Samarqand</option>
+              <option value="Buxoro">Buxoro</option>
+              <option value="Farg‘ona">Farg‘ona</option>
+              <option value="Andijon">Andijon</option>
+              <option value="Namangan">Namangan</option>
+              <option value="Qashqadaryo">Qashqadaryo</option>
+              <option value="Surxondaryo">Surxondaryo</option>
+              <option value="Jizzax">Jizzax</option>
+              <option value="Sirdaryo">Sirdaryo</option>
+              <option value="Navoiy">Navoiy</option>
+              <option value="Xorazm">Xorazm</option>
+              <option value="Qoraqalpog‘iston">Qoraqalpog‘iston</option>
+            </select>
+            <span class="error-msg" data-error-for="regRegion"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="regNotes">Izoh (ixtiyoriy)</label>
+          <textarea id="regNotes" name="notes" rows="3" placeholder="Rang, to‘lov usuli yoki qo‘shimcha savolingiz..."></textarea>
+        </div>
+
+        <div class="modal-form-actions">
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Ariza yuborish</button>
+        </div>
+
+        <div class="form-success" id="regSuccess" role="status" aria-live="polite" hidden>
+          <div class="success-icon">✓</div>
+          <div>
+            <strong>Tabriklaymiz! Arizangiz yuborildi.</strong>
+            <p id="regSuccessText"></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Model Details Modal ("Batafsil") -->
+  <div class="modal-backdrop" id="detailsModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detailsTitle">
+    <div class="modal-dialog modal-dialog-lg glass-panel">
+      <button type="button" class="modal-close" id="closeDetailsModal" aria-label="Oynani yopish">×</button>
+      <div class="details-body" id="detailsBody">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-backdrop lightbox-backdrop" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close lightbox-close" id="closeGalleryModal" aria-label="Galereyani yopish">×</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="galleryPrev" aria-label="Oldingi rasm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption class="lightbox-footer glass-panel">
+          <div>
+            <span class="lightbox-tag" id="lightboxTag"></span>
+            <h3 id="lightboxCaption"></h3>
+          </div>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 10</span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="galleryNext" aria-label="Keyingi rasm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
